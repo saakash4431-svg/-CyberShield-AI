@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+
+# Env
+.env
+
+# Node
+node_modules/
+dist/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Database backups
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Build and cache
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Old duplicate project copy
+/cybershield-ai/
+
+# TypeScript build cache
+*.tsbuildinfo
